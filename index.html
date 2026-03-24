@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星光占卜 | 探索你的今日運氣</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 歡迎畫面 -->
+        <div id="welcome-screen" class="screen active">
+            <div class="stars-bg"></div>
+            <h1>✨ 神秘星光占卜 ✨</h1>
+            <p class="intro">閉上雙眼，在心中默念你的問題，<br>當你準備好時，請點擊下方的按鈕，揭曉今日運勢。</p>
+            <button id="draw-btn" class="mystic-btn">
+                <span class="btn-icon">🔮</span>
+                <span class="btn-text">開始占卜</span>
+            </button>
+        </div>
+
+        <!-- 讀取畫面 (增加神秘感) -->
+        <div id="loading-screen" class="screen">
+            <div class="crystal-ball-anim">🔮</div>
+            <p>星辰正在為你指引方向...</p>
+        </div>
+
+        <!-- 結果畫面 -->
+        <div id="result-screen" class="screen">
+            <h2 id="result-title">大吉</h2>
+            <p id="result-desc" class="result-desc">星光璀璨，一切順利！</p>
+            
+            <div class="aspect-grid">
+                <div class="aspect-card">
+                    <div class="aspect-icon">💼</div>
+                    <h3>工作</h3>
+                    <p id="aspect-work">順暢無阻</p>
+                </div>
+                <div class="aspect-card">
+                    <div class="aspect-icon">📚</div>
+                    <h3>學業</h3>
+                    <p id="aspect-study">靈感湧現</p>
+                </div>
+                <div class="aspect-card">
+                    <div class="aspect-icon">❤️</div>
+                    <h3>愛情</h3>
+                    <p id="aspect-love">甜蜜如意</p>
+                </div>
+                <div class="aspect-card">
+                    <div class="aspect-icon">💰</div>
+                    <h3>金錢</h3>
+                    <p id="aspect-money">財源廣進</p>
+                </div>
+            </div>
+
+            <div class="conclusion-box">
+                <span class="quote-icon">❝</span>
+                <p id="result-conclusion">這是一句結語</p>
+                <span class="quote-icon bottom">❞</span>
+            </div>
+
+            <button id="retry-btn" class="mystic-btn secondary">
+                <span class="btn-icon">✨</span>
+                <span class="btn-text">再占卜一次</span>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
